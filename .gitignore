@@ -1,0 +1,14 @@
+venv/
+.venv/
+
+dataset/raw/
+dataset/*.zip
+
+runs/
+
+*.pt
+
+__pycache__/
+*.pyc
+
+.vscode/
